@@ -420,3 +420,30 @@ function setupPhotoViewer() {
 }
 
 setupPhotoViewer();
+
+
+// Reusable anniversary text: <span data-years-since="1965-07-21">61 years ago</span>
+(() => {
+  function updateYearsAgo() {
+    const today = new Date();
+    document.querySelectorAll('[data-years-since]').forEach(element => {
+      const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(element.dataset.yearsSince);
+      if (!match) return;
+      const [, y, m, d] = match.map(Number);
+      const date = new Date(y, m - 1, d);
+      if (date.getFullYear() !== y || date.getMonth() !== m - 1 || date.getDate() !== d) return;
+      let years = today.getFullYear() - y;
+      if (today.getMonth() < m - 1 || (today.getMonth() === m - 1 && today.getDate() < d)) years--;
+      if (years < 0) return;
+      element.textContent = `${years} ${years === 1 ? 'year' : 'years'} ago`;
+    });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', updateYearsAgo, { once: true });
+  } else {
+    updateYearsAgo();
+  }
+  // Also refresh if the page stays open over an anniversary.
+  setInterval(updateYearsAgo, 60000);
+  document.addEventListener('visibilitychange', updateYearsAgo);
+})();
