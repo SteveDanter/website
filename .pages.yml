@@ -1,0 +1,301 @@
+media:
+  input: media
+  output: media
+content:
+  - name: two-holidays
+    label: A Tale of Two Holidays
+    type: file
+    path: data/two-holidays.json
+    format: json
+    fields:
+      - name: title
+        label: "Title"
+        type: string
+      - name: intro
+        label: "Introduction"
+        type: text
+      - name: p_1
+        label: "Paragraph 1"
+        type: text
+      - name: p_2
+        label: "Paragraph 2"
+        type: text
+      - name: p_3
+        label: "Paragraph 3"
+        type: text
+      - name: p_4
+        label: "Paragraph 4"
+        type: text
+      - name: figcaption_1
+        label: "Photo caption 1"
+        type: string
+      - name: p_5
+        label: "Paragraph 5"
+        type: text
+      - name: p_6
+        label: "Paragraph 6"
+        type: text
+      - name: p_7
+        label: "Paragraph 7"
+        type: text
+      - name: p_8
+        label: "Paragraph 8"
+        type: text
+      - name: p_9
+        label: "Paragraph 9"
+        type: text
+      - name: p_10
+        label: "Paragraph 10"
+        type: text
+      - name: p_11
+        label: "Paragraph 11"
+        type: text
+      - name: h2_1
+        label: "Section heading 1"
+        type: string
+      - name: p_12
+        label: "Paragraph 12"
+        type: text
+      - name: p_13
+        label: "Paragraph 13"
+        type: text
+      - name: p_14
+        label: "Paragraph 14"
+        type: text
+      - name: p_15
+        label: "Paragraph 15"
+        type: text
+      - name: p_16
+        label: "Paragraph 16"
+        type: text
+      - name: p_17
+        label: "Paragraph 17"
+        type: text
+      - name: p_18
+        label: "Paragraph 18"
+        type: text
+      - name: p_19
+        label: "Paragraph 19"
+        type: text
+      - name: h2_2
+        label: "Section heading 2"
+        type: string
+      - name: p_20
+        label: "Paragraph 20"
+        type: text
+      - name: p_21
+        label: "Paragraph 21"
+        type: text
+      - name: p_22
+        label: "Paragraph 22"
+        type: text
+      - name: figcaption_2
+        label: "Photo caption 2"
+        type: string
+      - name: p_23
+        label: "Paragraph 23"
+        type: text
+      - name: p_24
+        label: "Paragraph 24"
+        type: text
+      - name: p_25
+        label: "Paragraph 25"
+        type: text
+      - name: p_26
+        label: "Paragraph 26"
+        type: text
+      - name: h2_3
+        label: "Section heading 3"
+        type: string
+      - name: p_27
+        label: "Paragraph 27"
+        type: text
+      - name: p_28
+        label: "Paragraph 28"
+        type: text
+      - name: p_29
+        label: "Paragraph 29"
+        type: text
+      - name: figcaption_3
+        label: "Photo caption 3"
+        type: string
+      - name: p_30
+        label: "Paragraph 30"
+        type: text
+      - name: p_31
+        label: "Paragraph 31"
+        type: text
+      - name: p_32
+        label: "Paragraph 32"
+        type: text
+      - name: p_33
+        label: "Paragraph 33"
+        type: text
+      - name: h2_4
+        label: "Section heading 4"
+        type: string
+      - name: p_34
+        label: "Paragraph 34"
+        type: text
+      - name: p_35
+        label: "Paragraph 35"
+        type: text
+      - name: p_36
+        label: "Paragraph 36"
+        type: text
+      - name: figcaption_4
+        label: "Photo caption 4"
+        type: string
+      - name: p_37
+        label: "Paragraph 37"
+        type: text
+      - name: p_38
+        label: "Paragraph 38"
+        type: text
+      - name: h2_5
+        label: "Section heading 5"
+        type: string
+      - name: p_39
+        label: "Paragraph 39"
+        type: text
+      - name: figcaption_5
+        label: "Photo caption 5"
+        type: string
+      - name: p_40
+        label: "Paragraph 40"
+        type: text
+      - name: p_41
+        label: "Paragraph 41"
+        type: text
+      - name: p_42
+        label: "Paragraph 42"
+        type: text
+      - name: p_43
+        label: "Paragraph 43"
+        type: text
+      - name: h2_6
+        label: "Section heading 6"
+        type: string
+      - name: p_44
+        label: "Paragraph 44"
+        type: text
+      - name: figcaption_6
+        label: "Photo caption 6"
+        type: string
+      - name: p_45
+        label: "Paragraph 45"
+        type: text
+      - name: figcaption_7
+        label: "Photo caption 7"
+        type: string
+      - name: p_46
+        label: "Paragraph 46"
+        type: text
+      - name: p_47
+        label: "Paragraph 47"
+        type: text
+      - name: p_48
+        label: "Paragraph 48"
+        type: text
+      - name: h2_7
+        label: "Section heading 7"
+        type: string
+      - name: p_49
+        label: "Paragraph 49"
+        type: text
+      - name: p_50
+        label: "Paragraph 50"
+        type: text
+      - name: p_51
+        label: "Paragraph 51"
+        type: text
+      - name: h2_8
+        label: "Section heading 8"
+        type: string
+      - name: p_52
+        label: "Paragraph 52"
+        type: text
+      - name: p_53
+        label: "Paragraph 53"
+        type: text
+      - name: p_54
+        label: "Paragraph 54"
+        type: text
+      - name: figcaption_8
+        label: "Photo caption 8"
+        type: string
+      - name: p_55
+        label: "Paragraph 55"
+        type: text
+      - name: p_56
+        label: "Paragraph 56"
+        type: text
+      - name: p_57
+        label: "Paragraph 57"
+        type: text
+      - name: p_58
+        label: "Paragraph 58"
+        type: text
+      - name: p_59
+        label: "Paragraph 59"
+        type: text
+      - name: p_60
+        label: "Paragraph 60"
+        type: text
+      - name: p_61
+        label: "Paragraph 61"
+        type: text
+      - name: photo_1
+        label: Photo 1 file
+        type: image
+      - name: photo_alt_1
+        label: Photo 1 alternative text
+        type: string
+      - name: photo_2
+        label: Photo 2 file
+        type: image
+      - name: photo_alt_2
+        label: Photo 2 alternative text
+        type: string
+      - name: photo_3
+        label: Photo 3 file
+        type: image
+      - name: photo_alt_3
+        label: Photo 3 alternative text
+        type: string
+      - name: photo_4
+        label: Photo 4 file
+        type: image
+      - name: photo_alt_4
+        label: Photo 4 alternative text
+        type: string
+      - name: photo_5
+        label: Photo 5 file
+        type: image
+      - name: photo_alt_5
+        label: Photo 5 alternative text
+        type: string
+      - name: photo_6
+        label: Photo 6 file
+        type: image
+      - name: photo_alt_6
+        label: Photo 6 alternative text
+        type: string
+      - name: photo_7
+        label: Photo 7 file
+        type: image
+      - name: photo_alt_7
+        label: Photo 7 alternative text
+        type: string
+      - name: photo_8
+        label: Photo 8 file
+        type: image
+      - name: photo_alt_8
+        label: Photo 8 alternative text
+        type: string
+      - name: photo_9
+        label: Photo 9 file
+        type: image
+      - name: photo_alt_9
+        label: Photo 9 alternative text
+        type: string
