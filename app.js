@@ -28,8 +28,8 @@ function displayTitle(page) {
 
 /*
  * This controls the order of stories within each chapter.
- * It is used both by the homepage and by the Previous/Next
- * navigation on individual story pages.
+ * It is used by the homepage, the chapter sidebar, and the
+ * Previous/Next navigation on individual story pages.
  */
 const preferredOrder = {
   life: [
@@ -234,17 +234,52 @@ function currentStory() {
 }
 
 /*
+ * Automatically build the clickable chapter sidebar in <aside>
+ * showing all pages in the current category in preferredOrder.
+ */
+function setupChapterSidebar() {
+  const aside = document.querySelector(".story-layout > aside");
+  if (!aside) return;
+
+  const current = currentStory();
+  if (!current) return;
+
+  const stories = ordered(current.category);
+  if (!stories.length) return;
+
+  const chapterTitles = {
+    life: "Life",
+    bikes: "Bikes",
+    cars: "Cars",
+    work: "Working life",
+    travel: "Holidays & Travel",
+  };
+
+  const chapterName = chapterTitles[current.category] || current.category;
+  const allLabel = `← All ${chapterName.toLowerCase()}`;
+
+  const linksHtml = stories
+    .map((page) => {
+      const isCurrent = page.file === current.file;
+      const activeStyle = isCurrent
+        ? ' style="margin: 0; padding: 0.15rem 0 0.15rem 0.7rem; border-left: 3px solid #c25934; font-weight: 700; color: #1a1a1a;"'
+        : ' style="margin: 0; padding: 0.15rem 0 0.15rem 0.7rem; border-left: 3px solid transparent; opacity: 0.72;"';
+      return `<a href="${page.file}"${isCurrent ? ' class="is-current" aria-current="page"' : ""}${activeStyle}>${displayTitle(page)}</a>`;
+    })
+    .join("");
+
+  aside.innerHTML = `
+    <span>CHAPTER</span>
+    <strong>${chapterName}</strong>
+    <div class="chapter-sidebar-nav" style="display: flex; flex-direction: column; align-items: flex-start; gap: 0.15rem; margin-top: 0.6rem;">
+      <a href="index.html#${current.category}" class="chapter-back" style="margin: 0 0 0.35rem 0; padding-left: 0.7rem; opacity: 0.75;">${allLabel}</a>
+      ${linksHtml}
+    </div>
+  `;
+}
+
+/*
  * Create Previous/Next navigation on story pages.
- *
- * Navigation remains within the same chapter:
- *
- * Bikes  -> previous/next bike
- * Cars   -> previous/next car
- * Work   -> previous/next job
- * Travel -> previous/next travel story
- *
- * This means CGI doesn't suddenly lead into a Citroen C5,
- * for example.
  */
 function setupStoryNavigation() {
   const article = document.querySelector(".story-content");
@@ -323,6 +358,7 @@ setupMenu();
 renderHome();
 setupBackToTop();
 setupStoryNavigation();
+setupChapterSidebar();
 /* Photo viewer for in-article photographs and galleries. */
 function setupPhotoViewer() {
   const dialog = document.createElement('dialog');
