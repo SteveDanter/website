@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<!-- ==========================================================================
+     NEW PAGE CHECKLIST (Hidden from website visitors):
+     1. Save a copy of this file with your new page name (e.g., ford-capri.html).
+     2. Update the <title>, meta description, body theme class, and hero section.
+     3. Wiring up automatic PREVIOUS / NEXT buttons:
+        Once you save your new page, add its entry to site-data.js and put its
+        filename in the sequence list inside app.js so the navigation buttons
+        appear automatically!
+     ========================================================================== -->
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta name="description" content="SHORT SUMMARY OF THIS PAGE FOR GOOGLE/PREVIEWS"/>
+<title>PAGE TITLE — Steve Danter</title>
+<link href="styles.css" rel="stylesheet"/>
+<script defer src="site-data.js"></script>
+<script defer src="app.js"></script>
+</head>
+
+<!-- CHANGE THEME CLASS TO MATCH CHAPTER: story-theme-early, story-theme-bikes, story-theme-cars, story-theme-work, story-theme-leisure, or story-theme-family -->
+<body class="story-theme-bikes">
+<a class="skip-link" href="#story-content">Skip to the story</a>
+
+<header class="site-header story-header">
+  <a class="brand" href="index.html"><span class="brand-mark">SD</span><span>Steve Danter</span></a>
+  <a class="back-link" href="index.html">← All chapters</a>
+</header>
+
+<main class="story-shell" id="story-content">
+  <header class="story-hero">
+    <div class="story-heading">
+      <!-- CHANGE CHAPTER NAME BELOW (e.g., bikes, cars, travel, work) -->
+      <p class="eyebrow">CHAPTER NAME</p>
+      <h1>Main Page Heading</h1>
+      <p>Your short 1–2 sentence intro blurb goes right here.</p>
+    </div>
+    <!-- MAIN HERO PHOTO AT TOP OF PAGE -->
+    <div class="story-hero-image"><img alt="Hero photo description" src="media/YYYY/MM/hero-photo.jpg"/></div>
+  </header>
+
+  <div class="story-layout">
+    <aside>
+      <span>Chapter</span><strong>CHAPTER NAME</strong>
+      <!-- CHANGE #bikes TO MATCH SECTION ID ON INDEX.HTML (e.g., #cars, #work, #leisure) -->
+      <a href="index.html#bikes">More in this chapter →</a>
+    </aside>
+
+    <!-- EDIT YOUR STORY BETWEEN THESE TWO COMMENTS -->
+    <article class="story-content">
+
+      <h2>First Section Heading</h2>
+      <p>First paragraph of your story goes here.</p>
+      <p>Second paragraph of your story goes here.</p>
+
+      <!-- PHOTO FLOATED LEFT (Text wraps around the right side) -->
+      <figure class="story-float-left">
+        <img alt="Description of left photo" loading="lazy" src="media/YYYY/MM/photo-left.jpg"/>
+        <figcaption>Caption for your left-floated photo.</figcaption>
+      </figure>
+
+      <p>Text that wraps alongside your left-floated photo goes here.</p>
+      <p>Add as many paragraphs as you need.</p>
+
+      <h2>Second Section Heading</h2>
+      <p>Opening paragraph for the next section.</p>
+
+      <!-- PHOTO FLOATED RIGHT (Text wraps around the left side) -->
+      <figure class="story-float-right">
+        <img alt="Description of right photo" loading="lazy" src="media/YYYY/MM/photo-right.jpg"/>
+        <figcaption>Caption for your right-floated photo.</figcaption>
+      </figure>
+
+      <p>Text that wraps alongside your right-floated photo goes here.</p>
+
+      <h3>Optional Sub-Heading</h3>
+      <p>Use an h3 tag when you want a smaller sub-section inside a main section.</p>
+
+      <!-- FULL-WIDTH PHOTO (Spans across the whole column, no text wrapping) -->
+      <figure>
+        <img alt="Description of wide photo" loading="lazy" src="media/YYYY/MM/photo-wide.jpg"/>
+        <figcaption>Caption for a full-width landscape photo.</figcaption>
+      </figure>
+
+      <p>Closing paragraph wrapping up the story.</p>
+
+      <!-- OPTIONAL BUTTON AT BOTTOM OF PAGE (Remove this div if app.js adds your Previous/Next buttons automatically) -->
+      <div class="story-actions">
+        <a class="story-button" href="next-page.html">
+          Next chapter: Next Page Title
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+
+    </article>
+    <!-- END OF EDITABLE STORY -->
+  </div>
+</main>
+
+<footer>
+  <div class="footer-title">Still moving.</div>
+  <div class="footer-meta"><p>A life story by Steve Danter</p><a href="index.html">Return home →</a></div>
+</footer>
+</body>
+</html>
